@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang=zh">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- 手機也可正確縮放 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Harry Lin's Curriculum Vitae</title>
+
+    <!-- 連結css樣式選擇器 -->
+    <link rel="stylesheet" href="style/style.css">
+
+    <!-- 載入JavaScript -->
+    <script type="module" src="build/Main.js"></script>
+</head>
+<body>
+    <header>
+
+        <!-- 導航列按鍵 -->
+        <div id="NavBox">
+            <button id="HomeButton" class="NavBoxButton" data-target="HomeSection" data-i18n="Nav.Home">主頁</button>
+            <button id="EducationButton" class="NavBoxButton" data-target="EducationSection" data-i18n="Nav.Education">學歷</button>
+            <button id="ExperienceButton" class="NavBoxButton" data-target="ExperienceSection" data-i18n="Nav.Experience">經歷</button>
+            <button id="GloryButton" class="NavBoxButton" data-target="GlorySection" data-i18n="Nav.Glory">榮譽</button>
+            <button id="CertificateButton" class="NavBoxButton" data-target="CertificateSection" data-i18n="Nav.Certificate">證書</button>
+            <button id="ContactButton" class="NavBoxButton" data-target="ContactSection" data-i18n="Nav.Contact">聯絡</button>
+            <span id="Indicator" class="IndicatorSpan"></span>
+        </div>
+
+        <!-- 語系選擇按鍵 -->
+        <div id="LanguageBox">
+            <Button id="ChineseButton" class="LanguageBoxButton" data-language="zh-TW">中文</Button>
+            <Button id="EnglishButton" class="LanguageBoxButton" data-language="en">English</Button>
+        </div>
+    </header>
+
+    <main>
+        <div id="ContentPanel">
+
+            <!-- 主頁 -->
+            <section id="HomeSection">
+                <div id="HomeSpanPanel" class="HomePanel">
+                    <span id="AboutMe1" class="HomeSpan"></span>
+                    <span id="AboutMe2" class="HomeSpan"></span>
+                </div>
+                <!-- img src="./me.png" alt="MyPhoto" id="MyPhoto" -->
+                <div id="HomeButtonPanel" class="HomePanel">
+                    <Button id="ExpertiseButton1" class="ExpertiseButton" data-target="ExpertiseOneSection">軟體設計</Button>
+                    <Button id="ExpertiseButton2" class="ExpertiseButton" data-target="ExpertiseTwoSection">韌體設計</Button>
+                    <Button id="ExpertiseButton3" class="ExperiseButton" data-target="ExpertiseThreeSection">物理問題解決方案</Button>
+                </div>
+            </section>
+
+            <!-- 學歷 -->
+            <section id="EducationSection">
+                <span id="EducationTest">EducationTest</span>
+            </section>
+
+            <!-- 經歷 -->
+            <section id="ExperienceSection">
+                <span id="ExperienceTest">ExperienceTest</span>
+            </section>
+
+            <!-- 榮譽 -->
+            <section id="GlorySection">
+                <span id="GloryTest">GloryTest</span>
+            </section>
+
+            <!-- 證書 -->
+            <section id="CertificateSection">
+                <span id="CertificateTest">CertificateTest</span>
+            </section>
+
+            <!-- 聯絡 -->
+            <section id="ContactSection">
+                <span id="ContactTest">ContactTest</span>
+            </section>
+
+            <!-- 專長1 -->
+            <section id="ExpertiseOneSection">
+                <span id="ExpertiseOneTest">ExpertiseOneTest</span>
+            </section>
+
+            <!-- 專長2 -->
+            <section id="ExpertiseTwoSection">
+                <span id="ExpertiseTwoTest">ExpertiseTwoTest</span>
+            </section>
+
+            <!-- 專長3 -->
+            <section id="ExpertiseThreeSection">
+                <span id="ExpertiseThreeTest">ExpertiseThreeTest</span>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div id="FooterPanel">
+            <span id="Email">Contact: pcgm6765@gmail.com</span>
+        </div>
+    </footer>
+</body>
+</html>

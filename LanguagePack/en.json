@@ -1,0 +1,10 @@
+{
+  "Nav": {
+    "Home" : "Home",
+    "Education" : "Education",
+    "Experience" : "Experience",
+    "Glory" : "Glory",
+    "Certificate" : "Certificate",
+    "Contact" : "Contact"
+  }
+}

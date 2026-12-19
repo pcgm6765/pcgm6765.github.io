@@ -1,0 +1,10 @@
+{
+  "Nav" : {
+    "Home" : "主頁",
+    "Education" : "學歷",
+    "Experience" : "經歷",
+    "Glory" : "榮譽",
+    "Certificate" : "證書",
+    "Contact" : "聯絡"
+  }
+}

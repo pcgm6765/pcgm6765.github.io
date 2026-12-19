@@ -1,0 +1,93 @@
+/* 讓所有元件都用邊界計算寬高 */
+*{
+    box-sizing: border-box;
+}
+
+/* 儲存常用變數 */
+:root{
+    --color-nav: #fff;
+    --color-text: #000;
+    --color-background: #f3f3f3;
+    --color-selected-text: #1FA1FF;
+    --color-hover-text: #239ec6;
+}
+
+/* header外躥 */
+header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    background-color: var(--color-nav);
+}
+
+/* 導航列外觀 */
+#NavBox{
+    display: flex;
+    grid-column: 2;
+    gap: 8px;
+    justify-content: center;
+}
+
+/* 導航列按鍵外觀設定 */
+.NavBoxButton{
+    background-color: var(--color-nav);
+    color: var(--color-text);
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    padding: 8px 16px;
+    font-size: 2rem;
+}
+
+.NavBoxButton.Selected{
+    color: var(--color-selected-text);
+    font-weight:bold;
+}
+
+.NavBoxButton:hover{
+    color: var(--color-hover-text);
+    font-weight:bold;
+}
+
+.IndicatorSpan{
+    background-color: var(--color-selected-text);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 20px;
+    border-radius: 3px;
+    transition: left 0.3s ease, width 0.3s ease;
+}
+
+/* 語系選擇按鍵列外觀 */
+#LanguageBox{
+    display: flex;
+    grid-column: 3;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+/* 語系選擇按鍵列外觀設定 */
+.LanguageBoxButton{
+    background-color: var(--color-nav);
+    color: var(--color-text);
+    border: none;
+}
+
+.LanguageBoxButton:hover{
+    background-color: var(--color-nav);
+    color: var(--color-hover-text);
+    border: none;
+    cursor: pointer;
+}
+
+.LanguageBoxButton.Selected{
+    background-color: var(--color-nav);
+    color: var(--color-selected-text);
+    border: none;
+}
+
+
+
+
+
