@@ -4,7 +4,7 @@ export class Language{
     }
     LanguagePackDict : Record<string, any> ={};
     async LanguageChange(szLanguage: string) : Promise<void> {
-        this.LanguagePackDict[szLanguage]??=await fetch(`/LanguagePack/${szLanguage}.json`).then(res=>res.json());
+        this.LanguagePackDict[szLanguage]??=await fetch(`./LanguagePack/${szLanguage}.json`).then(res=>res.json());
         document.querySelectorAll<HTMLElement>("[data-i18n]").forEach(el=>{
             el.textContent=this.get(el.dataset.i18n!, szLanguage);
         });
